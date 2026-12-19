@@ -258,7 +258,6 @@ export const deleteProduct = async (req, res) => {
   }
 };
 
-
 export const getProductCategories = async (req, res) => {
   try {
     const categories = await productModel.distinct("category");
